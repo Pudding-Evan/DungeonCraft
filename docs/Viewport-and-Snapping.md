@@ -1,5 +1,7 @@
 # Viewport and snapping
 
+**English** · [简体中文](zh-CN/Viewport-and-Snapping.md)
+
 The **Entities** viewport supports placement editing in manual rooms and individual corridor parts. A complete corridor, a door, or a procedural room opens as a generated preview with camera and focus controls.
 
 ## Tools and snapping

@@ -1,5 +1,7 @@
 # Generation settings
 
+**English** · [简体中文](zh-CN/Generation-Settings.md)
+
 In **Dungeon**, choose the candidates on the left and edit **Generation settings** on the right. Keep **Seed** fixed and click **Generate** after each change to compare layouts.
 
 ![Rooms, Layout, Corridors, Doors, and advanced Search settings](images/generation-fields.png)

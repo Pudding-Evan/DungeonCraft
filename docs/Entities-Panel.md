@@ -1,5 +1,7 @@
 # Entities panel
 
+**English** · [简体中文](zh-CN/Entities-Panel.md)
+
 **Entities** edits room, corridor and door assets. [`Source/DungeonCraftEditor/Views/Entities/SDungeonEntityPanel.cpp`](../Source/DungeonCraftEditor/Views/Entities/SDungeonEntityPanel.cpp) builds the panel. [`Presenters/Entities/EntityPresenter.cpp`](../Source/DungeonCraftEditor/Presenters/Entities/EntityPresenter.cpp) in the editor module manages the current entity and the tools available for it.
 
 ![Entities viewport with the transform gizmo, placement group and Placed Elements list](images/room-placement.png)

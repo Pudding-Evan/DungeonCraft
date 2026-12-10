@@ -1,5 +1,7 @@
 # Corridors
 
+**English** · [简体中文](zh-CN/Corridors.md)
+
 Select a Corridor Entity in **Entities**. The three part buttons at the right open individual pieces for editing. **Preview** returns to the assembled path.
 
 ![The Corner part, its passage, and the part selection buttons](images/corridor-parts.png)

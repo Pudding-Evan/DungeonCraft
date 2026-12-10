@@ -1,5 +1,7 @@
 # Rooms, corridors, and doors
 
+**English** · [简体中文](zh-CN/Rooms-Corridors-and-Doors.md)
+
 Open **DungeonCraft → Entities** from the main toolbar. Select an Entity on the left, preview it in the center, and edit its settings on the right.
 
 ![Entities with the asset list, viewport, settings, and Placed Elements](images/entity-overview.png)

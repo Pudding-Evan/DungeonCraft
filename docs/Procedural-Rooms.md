@@ -1,5 +1,7 @@
 # Procedural rooms
 
+**English** · [简体中文](zh-CN/Procedural-Rooms.md)
+
 Select a **Procedural** room in **Entities**. On the right, **Room Pieces** supplies the building parts, **Generation** sets the floor shape, and **Openings** sets the number and width of possible connections. The preview uses the current settings and Entity seed.
 
 ![A procedural room footprint with its room pieces and generation settings](images/proc-overview.png)

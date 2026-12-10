@@ -1,5 +1,7 @@
 # Elements panel
 
+**English** · [简体中文](zh-CN/Elements-Panel.md)
+
 Open **Entities → Element Library** to create and edit reusable Elements. The paths below are relative to [`Source/DungeonCraftEditor/`](../Source/DungeonCraftEditor). For the user controls, see [Element library](Element-Library.md).
 
 ![Elements window with the command bar, element list and details pane](images/library.png)

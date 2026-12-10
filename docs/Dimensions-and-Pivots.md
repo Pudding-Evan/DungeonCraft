@@ -1,5 +1,7 @@
 # Dimensions and pivots
 
+**English** · [简体中文](zh-CN/Dimensions-and-Pivots.md)
+
 ## Floors
 
 ![A floor mesh and its Floor Seams entries in Element Details](images/floor-spec.png)

@@ -1,5 +1,7 @@
 # Substrate
 
+**English** · [简体中文](zh-CN/Substrate.md)
+
 ## Project setting
 
 In **Edit → Project Settings → Engine → Rendering**, search for **Substrate materials**. Enable it to use Substrate, or clear it to use the conventional material inputs. Restart the editor if prompted. The original sample project enables it. When the plugin is installed in another project, that project’s rendering setting applies.

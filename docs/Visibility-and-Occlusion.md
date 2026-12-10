@@ -1,5 +1,7 @@
 # Visibility and occlusion
 
+**English** · [简体中文](zh-CN/Visibility-and-Occlusion.md)
+
 The **Fab edition** adds exploration shading and foreground wall cutaways. Both editions include the base dungeon map, caverns, and exterior depth fog.
 
 ## Fab assets

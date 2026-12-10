@@ -1,5 +1,7 @@
 # Plugin settings and examples
 
+**English** · [简体中文](zh-CN/Plugin-Settings-and-Examples.md)
+
 ## Plugin editor
 
 In **Edit → Plugins**, search for **DungeonCraft** and enable it.

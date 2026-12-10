@@ -1,5 +1,7 @@
 # Seeds
 
+**English** · [简体中文](zh-CN/Seeds.md)
+
 The seed at the top of **Dungeon** controls the whole layout. The seed under **Entities → Preview** lets you inspect one room or corridor on its own.
 
 ![The entity preview seed beside the dungeon generation seed](images/seeds.png)

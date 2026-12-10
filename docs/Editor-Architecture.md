@@ -1,5 +1,7 @@
 # Editor architecture
 
+**English** · [简体中文](zh-CN/Editor-Architecture.md)
+
 The main **DungeonCraft** toolbar button opens a window with two tabs, **Entities** and **Dungeon**. **Element Library** in the lower-left corner of **Entities** opens **Elements** as a separate window.
 
 ## Modules

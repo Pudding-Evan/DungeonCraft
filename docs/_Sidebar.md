@@ -1,4 +1,4 @@
-[Home](Home.md)
+[English home](Home.md) · [中文首页](zh-CN/Home.md)
 
 **Plugin**
 

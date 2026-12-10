@@ -1,5 +1,7 @@
 # Element library
 
+**English** · [简体中文](zh-CN/Element-Library.md)
+
 In **Entities**, click **Element Library** to open **Elements**. See [Assets](Assets.md) for the location of the chest icon.
 
 ## Browsing and filtering

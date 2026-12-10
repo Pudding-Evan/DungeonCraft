@@ -1,5 +1,7 @@
 # Dungeon generation
 
+**English** · [简体中文](zh-CN/Dungeon-Generation.md)
+
 Open **DungeonCraft → Dungeon**. Select the allowed rooms, corridors, and doors under **Generation candidates**, set the layout rules on the right, then click **Generate**. **Generated instances** lists the pieces actually placed. The supplied dungeon definition is `/DungeonCraft/Data/dungeon/DA_Compact`.
 
 ![Candidate list, plan view, generation settings, and generated instances](images/dungeon-overview.png)

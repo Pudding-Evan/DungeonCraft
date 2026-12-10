@@ -1,5 +1,7 @@
 # Manual rooms
 
+**English** · [简体中文](zh-CN/Manual-Rooms.md)
+
 In **Entities**, select a **Manual** room and choose **Select** to work with individual placements. To paint floors and walls together, see [Room brushes](Room-Brushes.md).
 
 ## Placement and selection

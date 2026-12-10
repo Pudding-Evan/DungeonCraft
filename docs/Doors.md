@@ -1,5 +1,7 @@
 # Doors
 
+**English** · [简体中文](zh-CN/Doors.md)
+
 Select a Door Entity in **Entities**. Set the door body, floor, and width in the right-hand panel.
 
 ![Door body and floor slots, the Width setting, and the two openings in top view](images/door-guide.png)

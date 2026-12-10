@@ -1,5 +1,7 @@
 # Dungeon panel
 
+**English** · [简体中文](zh-CN/Dungeon-Panel.md)
+
 **Dungeon** edits a dungeon definition and previews a generated layout. The controls live in [`Source/DungeonCraftEditor/`](../Source/DungeonCraftEditor). The layout and the actors shown in the preview are built by [`Source/DungeonCraftRuntime/`](../Source/DungeonCraftRuntime).
 
 ![Dungeon toolbar, candidate and instance lists, preview, and details](images/dungeon-overview.png)

@@ -1,5 +1,7 @@
 # Caverns and fog
 
+**English** · [简体中文](zh-CN/Caverns-and-Fog.md)
+
 In **Dungeon → Generation settings → Cavern**, set the outer walls and depth fog around the dungeon. **World → World Settings** points to the shared materials and mesh used by this dungeon definition.
 
 ![Outer wall dimensions, exterior fog, and the world settings asset](images/cavern-fields.png)

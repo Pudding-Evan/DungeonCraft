@@ -1,5 +1,7 @@
 # Cells and openings
 
+**English** · [简体中文](zh-CN/Cells-and-Openings.md)
+
 ## Cell types
 
 Select a manual room or a corridor part in **Entities**. Click **Cells** (`O`) at the upper left of the viewport. In top or perspective view, left-click or drag to paint cells with the selected type.

@@ -1,5 +1,7 @@
 # Room brushes
 
+**English** · [简体中文](zh-CN/Room-Brushes.md)
+
 In a manual room, choose **Brush** at the upper left of the viewport. Set the destination group in **Placed Elements → Place in** before painting.
 
 ## Single-Element brush

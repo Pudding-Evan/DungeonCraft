@@ -1,5 +1,7 @@
 # Entrance and walkable cells
 
+**English** · [简体中文](zh-CN/Entrance-and-Walkable-Cells.md)
+
 A successful `GenerateDungeon` makes the entrance and walk grid available before actors are spawned. In the snippets below, `Dungeon` is a reference to the current world's `UDungeonWorldSubsystem`.
 
 ## Player spawn

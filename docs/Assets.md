@@ -1,5 +1,7 @@
 # Assets
 
+**English** · [简体中文](zh-CN/Assets.md)
+
 A **mesh or Actor class** supplies geometry or behavior. A Static Mesh can provide a wall panel. A Blueprint Actor can provide a door that opens.
 
 An **Element** references one of these resources and describes how DungeonCraft can use it. For example, a wall Element records its tags, shape, and placement against the floor. Many rooms can share the same Element.

@@ -1,5 +1,7 @@
 # Element types and tags
 
+**English** · [简体中文](zh-CN/Element-Types-and-Tags.md)
+
 ## Resource types
 
 Choose **Elements → New Element → Element Type**. The type determines what DungeonCraft creates in the level. The tags determine which part slots accept it.

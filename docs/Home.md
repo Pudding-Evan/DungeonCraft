@@ -1,5 +1,7 @@
 # DungeonCraft
 
+**English** · [简体中文](zh-CN/Home.md)
+
 DungeonCraft is an Unreal Engine plugin for building rooms, corridors, and doors from reusable parts and generating a playable dungeon from a seed.
 
 ## Features

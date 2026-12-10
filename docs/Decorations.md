@@ -1,5 +1,7 @@
 # Decorations
 
+**English** · [简体中文](zh-CN/Decorations.md)
+
 In **Entities → Decorations**, turn on **Generate Decorations** and expand the floor or wall section. Rooms support both, corridors support floor decorations, and doors have no automatic decoration settings.
 
 ## Floor decorations

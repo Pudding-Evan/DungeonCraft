@@ -1,5 +1,7 @@
 # Instances and cleanup
 
+**English** · [简体中文](zh-CN/Instances-and-Cleanup.md)
+
 ## Spawned actors
 
 After `SpawnDungeonActors` succeeds, `GetDungeonActors()` returns weak pointers to the spawned `ADungeonEntityActor` objects. Check `Get()` or `IsValid()` before use. Reacquire them after regeneration.
