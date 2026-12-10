@@ -1,0 +1,7 @@
+* text=auto
+Config/** -text
+Source/** -text
+DungeonCraft.uplugin -text
+*.uasset binary
+*.umap binary
+*.png binary
