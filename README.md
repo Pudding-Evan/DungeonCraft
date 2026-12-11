@@ -2,6 +2,8 @@
 
 DungeonCraft is an Unreal Engine plugin for assembling rooms, corridors, and doors from reusable parts. A seed and a dungeon definition reproduce the layout in game.
 
+[Watch the demo on YouTube](https://www.youtube.com/watch?v=5fuY43Lvemw) · [B 站观看中文演示](https://www.bilibili.com/video/BV12SCGzzEsw/)
+
 [English wiki](https://github.com/Pudding-Evan/DungeonCraft/wiki) · [简体中文 Wiki](https://github.com/Pudding-Evan/DungeonCraft/wiki/%E4%B8%AD%E6%96%87%E9%A6%96%E9%A1%B5) · [Element library](https://github.com/Pudding-Evan/DungeonCraft/wiki/Element-Library) · [Dungeon generation](https://github.com/Pudding-Evan/DungeonCraft/wiki/Dungeon-Generation) · [Runtime integration](https://github.com/Pudding-Evan/DungeonCraft/wiki/Runtime-Integration)
 
 ![The same dungeon in the editor's 3D view and plan view](docs/images/dungeon-views.png)
