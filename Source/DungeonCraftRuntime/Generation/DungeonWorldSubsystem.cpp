@@ -17,6 +17,7 @@
 #include "Generation/DungeonWalkGrid.h"
 #include "Generation/DungeonWorldSettings.h"
 #include "Engine/Texture2D.h"
+#include "MaterialDomain.h"
 #include "Materials/Material.h"
 #include "Materials/MaterialInstanceDynamic.h"
 #include "UObject/GCObject.h"

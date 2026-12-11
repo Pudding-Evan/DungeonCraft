@@ -21,7 +21,7 @@ To keep the sample's startup and spawn behavior but use your own dungeon or char
 
 `ADungeonSampleGameMode::StartPlay` generates the layout using `DungeonDefinition->PreviewSeed`, then spawns the actors. To use the same seed you set in the editor, edit **Dungeon → Seed** and click **Save** on the definition used by your GameMode. **Generate** previews that seed. **Random** chooses a new value. `RestartPlayer` uses the generated entrance for the player spawn.
 
-The map's **GameMode Override** controls startup and player spawning. The **World Settings** asset assigned inside a dungeon definition supplies cavern materials and the fog mesh. The GitHub base map is `/DungeonCraft/Samples/Maps/Dungeon`. Its assets were saved with an Unreal Engine 5.9 source build and cannot be loaded unchanged in Unreal Engine 5.8. See [Visibility and occlusion](Visibility-and-Occlusion.md) for the additional Fab sample.
+The map's **GameMode Override** controls startup and player spawning. The **World Settings** asset assigned inside a dungeon definition supplies cavern materials and the fog mesh. The GitHub base map is `/DungeonCraft/Samples/Maps/Dungeon`. The assets in this release were saved with Unreal Engine 5.8. See [Visibility and occlusion](Visibility-and-Occlusion.md) for the additional Fab sample.
 
 ## Custom GameMode or game system
 

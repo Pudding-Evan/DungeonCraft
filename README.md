@@ -11,7 +11,7 @@ DungeonCraft is an Unreal Engine plugin for assembling rooms, corridors, and doo
 ## Installation
 
 1. Place the plugin in `<YourProject>/Plugins/DungeonCraft/` so the folder contains `DungeonCraft.uplugin`.
-2. Build the project's editor target with a compatible Unreal Engine source build. The sample assets were saved with a 5.9 source build and use a newer asset format than Unreal Engine 5.8 supports.
+2. Build the project's editor target with Unreal Engine 5.8. The included base sample assets were saved with UE 5.8.
 3. In **Edit → Plugins**, enable **DungeonCraft**. The **DungeonCraft** toolbar button opens **Entities** and **Dungeon**.
 
 ## Sample

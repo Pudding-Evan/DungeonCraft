@@ -2,7 +2,6 @@
 
 #include "AssetRegistry/ARFilter.h"
 #include "AssetRegistry/AssetRegistryModule.h"
-#include "AssetToolsModule.h"
 #include "Containers/Ticker.h"
 #include "Editor.h"
 #include "Element/DungeonElement.h"
@@ -13,33 +12,11 @@
 #include "UObject/UObjectIterator.h"
 #include "Entity/DungeonEntity.h"
 #include "Generation/DungeonDefinition.h"
-#include "IAssetTools.h"
 #include "Misc/PackageName.h"
 #include "Services/DungeonAssetMetadata.h"
 #include "Services/Entities/RoomBrush.h"
 #include "Settings/DungeonCraftEditorSettings.h"
 #include "Subsystems/ImportSubsystem.h"
-
-static bool DungeonRefreshCatalogReferences(TConstArrayView<FAssetRenameData> Renames, TArrayView<bool>)
-{
-    if (!Renames.ContainsByPredicate([](const FAssetRenameData& Rename)
-    {
-        return !Rename.bOnlyFixSoftReferences && Cast<UDungeonEntity>(Rename.Asset.Get());
-    })) { return true; }
-
-    // AssetTools uses the on-disk dependency graph. A just-saved catalog may still be waiting for the file watcher.
-    IAssetRegistry& Registry = IAssetRegistry::GetChecked();
-    TArray<FAssetData> Dungeons;
-    Registry.GetAssetsByClass(UDungeonDefinition::StaticClass()->GetClassPathName(), Dungeons, true);
-    TArray<FString> Files;
-    for (const FAssetData& Dungeon : Dungeons)
-    {
-        FString Filename;
-        if (FPackageName::DoesPackageExist(Dungeon.PackageName.ToString(), &Filename)) { Files.AddUnique(MoveTemp(Filename)); }
-    }
-    if (!Files.IsEmpty()) { Registry.ScanFilesSynchronous(Files, true); }
-    return true;
-}
 
 FText UDungeonCraftAssetSubsystem::PaintRoomRectangle(UDungeonEntity* Room, FIntPoint MinCell, FIntPoint MaxCellExclusive,
     double Height, FName Group, bool bErase)
@@ -65,7 +42,6 @@ void UDungeonCraftAssetSubsystem::Initialize(FSubsystemCollectionBase& Collectio
     Registry.OnAssetRemoved().AddUObject(this, &UDungeonCraftAssetSubsystem::AssetRemoved);
     Registry.OnAssetRenamed().AddUObject(this, &UDungeonCraftAssetSubsystem::AssetRenamed);
     Registry.OnFilesLoaded().AddUObject(this, &UDungeonCraftAssetSubsystem::FilesLoaded);
-    IAssetTools::Get().RegisterOnAssetPreRenameDelegate(GetFName(), FAssetPreRenameEvent::CreateStatic(&DungeonRefreshCatalogReferences));
     UImportSubsystem* Imports = Collection.InitializeDependency<UImportSubsystem>();
     Imports->OnAssetReimport.AddUObject(this, &UDungeonCraftAssetSubsystem::MeshChanged);
     Imports->OnAssetPostImport.AddWeakLambda(this, [this](UFactory*, UObject* Object) { MeshChanged(Object); });
@@ -76,10 +52,6 @@ void UDungeonCraftAssetSubsystem::Initialize(FSubsystemCollectionBase& Collectio
 
 void UDungeonCraftAssetSubsystem::Deinitialize()
 {
-    if (FAssetToolsModule* Tools = FModuleManager::GetModulePtr<FAssetToolsModule>("AssetTools"))
-    {
-        Tools->Get().UnregisterOnAssetPreRenameDelegate(GetFName());
-    }
     GEditor->OnBlueprintPreCompile().RemoveAll(this);
     GEditor->OnBlueprintCompiled().RemoveAll(this);
     FCoreUObjectDelegates::OnObjectPropertyChanged.RemoveAll(this);

@@ -12,6 +12,7 @@
 #include "Metadata/PCGMetadata.h"
 #include "PCGContext.h"
 #include "PCGElement.h"
+#include "UObject/UObjectGlobals.h"
 
 const FName UDungeonVegetationSamplerSettings::MeshAttribute(TEXT("Mesh"));
 
@@ -85,7 +86,9 @@ UPCGDefaultExecutionSource* UDungeonVegetationSamplerSettings::CreateSource(AAct
     if (UPCGSubsystem::GetInstance(Owner.GetWorld()))
     {
         Params.WorldObject = &Owner;
-        return IPCGBaseSubsystem::CreateExecutionSource<UPCGDefaultWorldObjectExecutionSource>(Params, &Owner);
+        auto* Source = NewObject<UPCGDefaultWorldObjectExecutionSource>(&Owner);
+        Source->Initialize(Params);
+        return Source;
     }
 #if WITH_EDITOR
     // Asset preview worlds run the same graph through the engine executor.

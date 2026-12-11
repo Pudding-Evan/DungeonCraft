@@ -4,7 +4,7 @@
 
 **Dungeon** 面板使用独立的预览世界。要在自己的地图生成地牢，可使用示例 GameMode，也可从当前游戏世界取得 `UDungeonWorldSubsystem`。
 
-GitHub 版的基础地图是 `/DungeonCraft/Samples/Maps/Dungeon`。随包资产使用 UE 5.9 源码版的格式，UE 5.8 无法原样读取。探索视野地图及配套 GameMode 仅在 Fab 版提供，见[视野与遮挡](Visibility-and-Occlusion.md)。
+GitHub 版的基础地图是 `/DungeonCraft/Samples/Maps/Dungeon`。这个发行版附带的示例资产由 UE 5.8 保存。探索视野地图及配套 GameMode 仅在 Fab 版提供，见[视野与遮挡](Visibility-and-Occlusion.md)。
 
 ## 示例 GameMode
 

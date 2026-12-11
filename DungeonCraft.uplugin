@@ -2,6 +2,7 @@
   "FileVersion": 3,
   "Version": 1,
   "VersionName": "0.1.0",
+  "EngineVersion": "5.8.0",
   "FriendlyName": "DungeonCraft",
   "Description": "Create dungeon elements, edit rooms, corridors and doors, and generate connected dungeon layouts.",
   "Category": "Level Design",

@@ -6,6 +6,7 @@
 #include "Services/DungeonCraftAssetSubsystem.h"
 #include "Services/DungeonAssetMetadata.h"
 #include "AssetToolsModule.h"
+#include "Generation/DungeonDefinition.h"
 #include "DungeonCraftTags.h"
 #include "Entity/DungeonEntity.h"
 #include "Entity/DungeonEntityBuilder.h"
@@ -180,6 +181,21 @@ UDungeonEntity* FEntityAssetEditor::DuplicateEntity(UDungeonEntity& Entity, FTex
     return Copy;
 }
 
+static void DungeonRefreshCatalogReferencesBeforeRename()
+{
+    // AssetTools uses the on-disk dependency graph. A just-saved catalog may still be waiting for the file watcher.
+    IAssetRegistry& Registry = IAssetRegistry::GetChecked();
+    TArray<FAssetData> Dungeons;
+    Registry.GetAssetsByClass(UDungeonDefinition::StaticClass()->GetClassPathName(), Dungeons, true);
+    TArray<FString> Files;
+    for (const FAssetData& Dungeon : Dungeons)
+    {
+        FString Filename;
+        if (FPackageName::DoesPackageExist(Dungeon.PackageName.ToString(), &Filename)) { Files.AddUnique(MoveTemp(Filename)); }
+    }
+    if (!Files.IsEmpty()) { Registry.ScanFilesSynchronous(Files, true); }
+}
+
 bool FEntityAssetEditor::RenameEntity(UDungeonEntity& Entity, const FString& RequestedName,
     const FString& Directory, FText& Error)
 {
@@ -189,6 +205,7 @@ bool FEntityAssetEditor::RenameEntity(UDungeonEntity& Entity, const FString& Req
     const FString AssetName = DungeonEntityAssetName(Name);
     if (Entity.GetName() != AssetName)
     {
+        DungeonRefreshCatalogReferencesBeforeRename();
         const FString PackageDirectory = FPackageName::GetLongPackagePath(Entity.GetOutermost()->GetName());
         if (!FModuleManager::LoadModuleChecked<FAssetToolsModule>("AssetTools").Get()
             .RenameAssets({ FAssetRenameData(&Entity, PackageDirectory, AssetName) }))
